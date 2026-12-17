@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PinFinder</title>
+  <link rel="stylesheet" href="../majorproject/style.css">
+</head>
+<body>
+
+<header>
+  <a class="logo" href="#home">PinFinder</a>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#pinfinder">PinFinder</a>
+    <a href="#about">How to use</a>
+  </nav>
+</header>
+
+<main>
+  <!-- Page 1: Home -->
+  <section id="home" class="page">
+    <h1>Find any PIN code quickly</h1>
+    <p>A simple directory for courier staff. Search by PIN code, area or district.</p>
+    <a class="btn" href="#pinfinder">Open PinFinder</a>
+  </section>
+
+  <!-- Page 2: PinFinder -->
+  <section id="pinfinder" class="page" hidden>
+    <h1>PIN code directory</h1>
+    <div class="controls">
+      <input type="text" id="search" placeholder="Try 421301, Kalyan or Pune">
+      <select id="sort">
+        <option value="none">Sort: default</option>
+        <option value="pin">Sort by PIN code</option>
+        <option value="area">Sort by area (A-Z)</option>
+      </select>
+    </div>
+
+    <p id="count"></p>
+    <p id="message"></p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>PIN</th>
+          <th>Area</th>
+          <th>District</th>
+          <th class="state">State</th>
+        </tr>
+      </thead>
+      <tbody id="tbody"></tbody>
+    </table>
+
+    <div class="address-box">
+      <h3>Full address</h3>
+      <p id="address">Click a row to see its address.</p>
+      <input type="text" id="pinBox" placeholder="Double-click a row to put its PIN here" readonly>
+      <button id="copyBtn">Copy PIN</button>
+    </div>
+  </section>
+
+  <!-- Page 3: How to use -->
+  <section id="about" class="page" hidden>
+    <h1>How to use PinFinder</h1>
+    <ol>
+      <li>Open the PinFinder page. All records load automatically.</li>
+      <li>Type in the search box to filter the rows.</li>
+      <li>Use the dropdown to sort the list.</li>
+      <li>Click a row to see the full address.</li>
+      <li>Double-click a row to copy its PIN.</li>
+    </ol>
+    <p>Built with HTML, CSS and JavaScript. Data is loaded from pincodes.json using fetch(), so run it with Live Server.</p>
+  </section>
+</main>
+
+<footer>PinFinder - Web Fundamentals Case Study</footer>
+
+<script src="../majorproject/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+[
+  { "pin": "421301", "area": "Kalyan West", "district": "Thane", "state": "Maharashtra" },
+  { "pin": "421306", "area": "Kalyan East", "district": "Thane", "state": "Maharashtra" },
+  { "pin": "421201", "area": "Dombivli East", "district": "Thane", "state": "Maharashtra" },
+  { "pin": "400601", "area": "Thane West", "district": "Thane", "state": "Maharashtra" },
+  { "pin": "400014", "area": "Dadar", "district": "Mumbai", "state": "Maharashtra" },
+  { "pin": "400069", "area": "Andheri East", "district": "Mumbai Suburban", "state": "Maharashtra" },
+  { "pin": "400050", "area": "Bandra West", "district": "Mumbai Suburban", "state": "Maharashtra" },
+  { "pin": "411005", "area": "Shivajinagar", "district": "Pune", "state": "Maharashtra" },
+  { "pin": "411038", "area": "Kothrud", "district": "Pune", "state": "Maharashtra" },
+  { "pin": "440012", "area": "Sitabuldi", "district": "Nagpur", "state": "Maharashtra" },
+  { "pin": "110001", "area": "Connaught Place", "district": "New Delhi", "state": "Delhi" },
+  { "pin": "560001", "area": "MG Road", "district": "Bengaluru Urban", "state": "Karnataka" },
+  { "pin": "600002", "area": "Anna Salai", "district": "Chennai", "state": "Tamil Nadu" },
+  { "pin": "700001", "area": "BBD Bagh", "district": "Kolkata", "state": "West Bengal" },
+  { "pin": "500001", "area": "Abids", "district": "Hyderabad", "state": "Telangana" }
+]
